@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRC Payroll Program</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e8eef4;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 25px 30px;
+            width: 420px;
+            border-radius: 12px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 10px 5px;
+            font-size: 15px;
+            color: #003366;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #8aa2c0;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #003366;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 11px;
+            margin-top: 20px;
+            background: #003366;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background: #00509d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>GRC PAYROLL PROGRAM</h2>
+        <table>
+            <tr>
+                <td>ID NUMBER</td>
+                <td><input type="text" id="idnumber"></td>
+            </tr>
+            <tr>
+                <td>LAST NAME</td>
+                <td><input type="text" id="lname"></td>
+            </tr>
+            <tr>
+                <td>FIRST NAME</td>
+                <td><input type="text" id="fname"></td>
+            </tr>
+            <tr>
+                <td>MIDDLE NAME</td>
+                <td><input type="text" id="mname"></td>
+            </tr>
+            <tr>
+                <td>JOB POSITION</td>
+                <td><input type="text" id="position"></td>
+            </tr>
+            <tr>
+                <td>RATE</td>
+                <td><input type="number" id="jobrate"></td>
+            </tr>
+            <tr>
+                <td>WORK DAYS</td>
+                <td><input type="number" id="workdays"></td>
+            </tr>
+        </table>
+
+        <button class="btn-submit" onclick="saveData()">SUBMIT</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

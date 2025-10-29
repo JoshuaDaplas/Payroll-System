@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payroll Summary</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e8eef4;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #ffffff;
+      padding: 25px 30px;
+      width: 450px;
+      border-radius: 12px;
+      box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 15px;
+    }
+
+    h3, h4 {
+      color: #003366;
+      margin-bottom: 10px;
+    }
+
+    .field {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    strong {
+      color: #003366;
+    }
+
+    span {
+      float: right;
+      color: #111;
+      font-weight: bold;
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: #aaa;
+      margin: 15px 0;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>PAYROLL SUMMARY</h2>
+
+    <!-- User Information -->
+    <div class="field">
+      <strong>Full Name:</strong>
+      <span id="fullname"></span>
+    </div>
+    <div class="field">
+      <strong>ID Number:</strong>
+      <span id="idnumber"></span>
+    </div>
+    <div class="field">
+      <strong>Position:</strong>
+      <span id="position"></span>
+    </div>
+    <div class="field">
+      <strong>Rate:</strong>
+      <span id="jobrate"></span>
+    </div>
+    <div class="field">
+      <strong>Workdays:</strong>
+      <span id="workdays"></span>
+    </div>
+
+    <hr>
+
+    <!-- Payroll Calculation -->
+    <h3>PAY DETAILS</h3>
+    <div class="field">
+      <strong>Gross Pay:</strong>
+      <span id="grosspay"></span>
+    </div>
+
+    <h4>Deductions</h4>
+    <div class="field">
+      <strong>SSS (5%):</strong>
+      <span id="sss"></span>
+    </div>
+    <div class="field">
+      <strong>Pag-IBIG (3%):</strong>
+      <span id="pagibig"></span>
+    </div>
+    <div class="field">
+      <strong>PhilHealth (2%):</strong>
+      <span id="philhealth"></span>
+    </div>
+    <div class="field">
+      <strong>Tax (5%):</strong>
+      <span id="tax"></span>
+    </div>
+
+    <div class="field">
+      <strong>Total Deductions:</strong>
+      <span id="totaldeductions"></span>
+    </div>
+
+    <div class="field">
+      <strong>Net Pay:</strong>
+      <span id="netpay"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
